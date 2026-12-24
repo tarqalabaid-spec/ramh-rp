@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="الموقع الرسمي لرمح RP — التفعيل، التقديمات، وآخر الإعلانات.">
+  <title>رمح RP | الموقع الرسمي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./config.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" data-page="home" aria-label="رمح RP - الرئيسية">
+      <span class="brand-mark">ر</span>
+      <span>رمح <b>RP</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+      <button class="nav-link active" data-page="home">الرئيسية</button>
+      <button class="nav-link" data-page="news">الإعلانات</button>
+      <button class="nav-link" data-page="rules">القوانين</button>
+      <button class="nav-link" data-page="activation">التفعيل</button>
+      <button class="nav-link" data-page="applications">التقديمات</button>
+    </nav>
+    <div class="header-actions">
+      <button class="admin-link" id="openAdmin">قائمة الإدارة</button>
+      <a class="discord-link" id="discordLink" href="https://discord.gg/wybF6SSvB" target="_blank" rel="noopener noreferrer">دخول الديسكورد <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page active" id="page-home">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="live-dot"></span> عالمك يبدأ من هنا</span>
+          <h1>أهلاً بك في<br><span>رمح RP</span></h1>
+          <p>اصنع قصتك، عِش التفاصيل، وكن جزءًا من مجتمع رمح. ابدأ بالتفعيل أو اختر القسم الذي ترغب بالتقديم عليه.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" data-page="activation">ابدأ التفعيل</button>
+            <button class="button button-quiet" data-page="applications">استعرض التقديمات</button>
+          </div>
+          <div class="hero-note"><span>✦</span> التزم بالقوانين واحترم جميع أفراد المجتمع</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+          <div class="art-core"><span>ر</span><small>RAMH ROLEPLAY</small></div>
+          <span class="art-star star-one">✦</span><span class="art-star star-two">✧</span>
+        </div>
+      </div>
+      <div class="quick-grid">
+        <button class="quick-card" data-page="activation"><span class="card-icon">◈</span><span><b>التفعيل</b><small>ابدأ رحلتك معنا</small></span><i>←</i></button>
+        <button class="quick-card" data-page="applications"><span class="card-icon">⌑</span><span><b>التقديمات</b><small>انضم إلى أحد الأقسام</small></span><i>←</i></button>
+        <button class="quick-card" data-page="news"><span class="card-icon">✦</span><span><b>الإعلانات</b><small>آخر أخبار رمح RP</small></span><i>←</i></button>
+        <a class="quick-card" href="https://discord.gg/wybF6SSvB" target="_blank" rel="noopener noreferrer"><span class="card-icon discord-icon">◉</span><span><b>مجتمع الديسكورد</b><small>انضم إلى السيرفر</small></span><i>↗</i></a>
+      </div>
+      <section class="home-news">
+        <div class="section-heading">
+          <div><span class="eyebrow">ابقَ على اطلاع</span><h2>آخر الإعلانات</h2></div>
+          <button class="text-link" data-page="news">جميع الإعلانات <span>←</span></button>
+        </div>
+        <div class="announcement-grid" id="homeAnnouncements"></div>
+      </section>
+    </section>
+
+    <section class="page content-page" id="page-news">
+      <div class="section-heading page-heading"><div><span class="eyebrow">من إدارة رمح RP</span><h1>الإعلانات والأخبار</h1><p>آخر المستجدات والتنبيهات الخاصة بالمجتمع.</p></div></div>
+      <div class="announcement-grid" id="allAnnouncements"></div>
+    </section>
+
+    <section class="page content-page" id="page-rules">
+      <div class="section-heading page-heading"><div><span class="eyebrow">مجتمعنا أولاً</span><h1>قوانين رمح RP</h1><p>يرجى قراءة القوانين والالتزام بها للحفاظ على تجربة ممتعة للجميع.</p></div></div>
+      <div class="rules-grid">
+        <article class="rule-card"><span>01</span><div><h3>احترام الجميع</h3><p>احترم أعضاء المجتمع والإدارة، وابتعد عن الإساءة والاستفزاز.</p></div></article>
+        <article class="rule-card"><span>02</span><div><h3>الالتزام بالرول بلاي</h3><p>حافظ على واقعية الشخصية ولا تفسد سيناريوهات الآخرين.</p></div></article>
+        <article class="rule-card"><span>03</span><div><h3>تجنب المخالفات</h3><p>لا تستخدم معلومات خارج الشخصية ولا تتصرف بما يخالف أنظمة السيرفر.</p></div></article>
+        <article class="rule-card"><span>04</span><div><h3>اتباع توجيهات الإدارة</h3><p>تعاون مع الإدارة واتبع التعليمات المتعلقة بسلامة المجتمع.</p></div></article>
+        <article class="rule-card"><span>05</span><div><h3>حل الخلافات بهدوء</h3><p>لا ترد على الخطأ بخطأ؛ ارفع ملاحظتك للإدارة عبر القنوات المناسبة.</p></div></article>
+        <article class="rule-card"><span>06</span><div><h3>حماية خصوصية المجتمع</h3><p>لا تنشر معلومات خاصة أو روابط مزعجة داخل السيرفر.</p></div></article>
+      </div>
+      <div class="notice-box">قد تُحدّث القوانين من الإدارة. تابع الإعلانات واقرأ آخر نسخة قبل المشاركة.</div>
+    </section>
+
+    <section class="page content-page" id="page-activation">
+      <div class="section-heading page-heading"><div><span class="eyebrow">خطوتك الأولى</span><h1>طلب التفعيل</h1><p>أكمل البيانات التالية لإرسال طلب التفعيل إلى قائمة الإدارة.</p></div></div>
+      <form class="form-card" id="activationForm">
+        <div class="form-title"><span class="card-icon">◈</span><div><h2>نموذج تفعيل عضو جديد</h2><p>تأكد من صحة معلوماتك قبل الإرسال.</p></div></div>
+        <div class="fields-grid">
+          <label class="field"><span>اسمك أو يوزرك في الديسكورد</span><input name="discord" required maxlength="80" autocomplete="nickname" placeholder="مثال: username"></label>
+          <label class="field"><span>اسمك في اللعبة / السوني / روبلوكس</span><input name="game" required maxlength="80" placeholder="اسم الحساب"></label>
+          <label class="field"><span>عمرك</span><input name="age" type="number" min="10" max="99" required placeholder="العمر"></label>
+          <label class="field"><span>اسم شخصيتك داخل الرول</span><input name="character" required maxlength="80" placeholder="الاسم داخل الرول"></label>
+          <label class="field field-wide"><span>ما معنى القتل العشوائي (RDM)؟</span><textarea name="rdm" required maxlength="1500" rows="3" placeholder="اكتب إجابتك هنا"></textarea></label>
+          <label class="field field-wide"><span>هل قرأت قوانين رمح RP وتوافق على الالتزام بها؟</span><select name="rules" required><option value="">اختر إجابتك</option><option value="نعم، قرأت القوانين وألتزم بها">نعم، قرأت القوانين وألتزم بها</option></select></label>
+        </div>
+        <div class="form-footer"><p>سيُحفظ طلبك في قائمة الإدارة الخاصة لمراجعته.</p><button class="button button-primary" type="submit">إرسال طلب التفعيل <span>←</span></button></div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="page content-page" id="page-applications">
+      <div class="section-heading page-heading"><div><span class="eyebrow">اصنع الفرق</span><h1>التقديمات</h1><p>اختر القسم المناسب وأجب عن الأسئلة لإرسال طلبك.</p></div></div>
+      <div class="department-grid" id="departmentGrid"></div>
+      <form class="form-card application-form" id="applicationForm">
+        <div class="form-title"><span class="card-icon" id="departmentIcon">✦</span><div><h2 id="departmentName">تقديم الإدارة</h2><p>أجب عن جميع الأسئلة بوضوح.</p></div></div>
+        <div class="fields-grid" id="applicationQuestions"></div>
+        <div class="form-footer"><p>سيُحفظ طلبك في قائمة الإدارة الخاصة لمراجعته.</p><button class="button button-primary" type="submit">إرسال التقديم <span>←</span></button></div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="page content-page" id="page-admin">
+      <div class="section-heading page-heading"><div><span class="eyebrow">إدارة الموقع</span><h1>قائمة الإدارة</h1><p>طلبات التفعيل والتقديمات والإعلانات.</p></div><button class="button button-quiet" id="adminLogout">تسجيل الخروج</button></div>
+      <div class="admin-tabs" role="tablist">
+        <button class="admin-tab active" data-admin-tab="submissions">الطلبات والتفعيلات</button>
+        <button class="admin-tab" data-admin-tab="decisions">سجل القرارات</button>
+        <button class="admin-tab" data-admin-tab="announcements" id="announcementTab" hidden>الإعلانات</button>
+      </div>
+      <div class="admin-panel active" id="admin-submissions">
+        <div class="admin-toolbar"><div><h2>طلبات المجتمع</h2><p>افتح الطلب للاطلاع على بياناته وإجاباته ثم اتخذ القرار.</p></div></div>
+        <div class="admin-filters" role="group" aria-label="تصفية الطلبات">
+          <button class="filter-button active" data-filter="pending">الطلبات الجديدة</button>
+          <button class="filter-button" data-filter="approved">المقبولة</button>
+          <button class="filter-button" data-filter="rejected">المرفوضة</button>
+          <button class="filter-button" data-filter="activation">طلبات التفعيل</button>
+          <button class="filter-button" data-filter="all">الكل</button>
+        </div>
+        <div class="submission-list" id="submissionList"></div>
+      </div>
+      <div class="admin-panel" id="admin-decisions">
+        <div class="admin-toolbar"><div><h2>سجل القرارات الإدارية</h2><p>سجل محفوظ لمن اتخذ القرار ومتى، مع نوع الطلب.</p></div></div>
+        <div class="decision-list" id="decisionList"></div>
+      </div>
+      <div class="admin-panel" id="admin-announcements"><div class="admin-toolbar"><div><h2>إدارة الإعلانات</h2><p>الإعلانات المنشورة تظهر لجميع زوار الموقع.</p></div></div><form class="form-card announcement-form" id="announcementForm"><label class="field"><span>عنوان الإعلان</span><input name="title" required maxlength="120"></label><label class="field"><span>نص الإعلان</span><textarea name="body" required maxlength="3000" rows="5"></textarea></label><div class="form-footer"><p>يمكن للفاوندر والأونر فقط نشر الإعلانات.</p><button class="button button-primary" type="submit">نشر الإعلان</button></div><div class="form-status" role="status" aria-live="polite"></div></form><div class="admin-announcement-list" id="adminAnnouncementList"></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home" data-page="home"><span class="brand-mark">ر</span><span>رمح <b>RP</b></span></a>
+    <p>مجتمع رمح RP — عش قصتك.</p>
+    <a class="footer-discord" href="https://discord.gg/wybF6SSvB" target="_blank" rel="noopener noreferrer">انضم إلى الديسكورد ↗</a>
+  </footer>
+
+  <dialog class="login-dialog" id="adminDialog">
+    <form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="إغلاق">×</button></form>
+    <div class="login-mark">ر</div>
+    <span class="eyebrow">مساحة خاصة</span>
+    <h2>قائمة الإدارة</h2>
+    <p>أدخل رمز الإدارة للمتابعة.</p>
+    <form id="adminLoginForm">
+      <label class="field"><span>نوع الصلاحية</span><select name="roleMode" required><option value="staff">إدارة / قائد — مراجعة الطلبات</option><option value="publisher">فاوندر / أونر — مراجعة ونشر</option></select></label>
+      <label class="field"><span>الرمز السري</span><input name="pin" type="password" autocomplete="current-password" minlength="12" required placeholder="أدخل الرمز السري"></label>
+      <button class="button button-primary full-button" type="submit">دخول إلى القائمة</button>
+      <div class="form-status" role="status" aria-live="polite"></div>
+    </form>
+    <small>استخدم رمزًا قويًا مختلفًا لكل صلاحية، ولا تشاركه.</small>
+  </dialog>
+</body>
+</html>
