@@ -393,7 +393,7 @@
     $$(".admin-tab").forEach((tab) => tab.classList.toggle("active", tab.dataset.adminTab === "submissions"));
     $("#adminDialog").close();
     showPage("admin");
-    status && clearStatus(status);
+    clearStatus($(".form-status", $("#adminLoginForm")));
   }
 
   async function logout() {

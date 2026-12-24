@@ -1,6 +1,6 @@
 window.RAMH_CONFIG = {
-  supabaseUrl: "https://YOUR-PROJECT.supabase.co",
-  supabaseAnonKey: "YOUR-SUPABASE-ANON-KEY",
-  reviewerEmail: "reviewer@example.com",
-  publisherEmail: "publisher@example.com"
+  supabaseUrl: "https://oufqojfsouqzuemketpv.supabase.co",
+  supabaseAnonKey: "sb_publishable_oiww25lsm6KGIF62ZGOKOQ_DROfJPYr",
+  reviewerEmail: "tarqalabaid@gmail.com",
+  publisherEmail: "tarqalabaid@gmail.com"
 };
